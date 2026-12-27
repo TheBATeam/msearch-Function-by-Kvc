@@ -1,7 +1,7 @@
 
 
  This mSearch module is Created by Kvc...On the request of 'Yasir' and
-'Richard'... on www.thebateam.org
+'Richard'... on https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)
 
  Syntax to use:
 

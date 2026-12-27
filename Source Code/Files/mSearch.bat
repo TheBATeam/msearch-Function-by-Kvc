@@ -6,7 +6,7 @@
 :: purpose...
 
 :: if you wanna publish this file on your website / blog or any other media... You have to mention
-:: our link 'www.thebateam.org' with this post...
+:: our link 'https://batch-man.com' with this post...
 
 :: this file is Given under the GNU licnce of Software products... search google for its terms...
 :: hence licensed free-ware...
@@ -148,7 +148,7 @@ exit /b 0
 echo.
 echo.
 echo. This mSearch module is Created by Kvc...On the request of 'Yasir' and
-echo 'Richard'... on www.thebateam.org
+echo 'Richard'... on https://batch-man.com
 echo.
 echo. Syntax to use:
 echo.
